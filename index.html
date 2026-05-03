@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ConnectSphere</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Your Network. Organized. Alive.</h1>
+    <p>Manage your contacts with style 🚀</p>
+
+    <div class="hero-actions">
+      <button id="addBtn">+ Add Contact</button>
+      <input type="text" id="search" placeholder="Search contacts..." />
+    </div>
+  </section>
+
+  <!-- CONTACTS -->
+  <section class="container">
+    <div id="contactList" class="grid"></div>
+  </section>
+
+  <!-- MODAL -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <h2>Add Contact</h2>
+
+      <input type="text" id="name" placeholder="Name" />
+      <input type="text" id="phone" placeholder="Phone" />
+      <input type="email" id="email" placeholder="Email" />
+      <select id="category">
+        <option>Friend</option>
+        <option>Work</option>
+        <option>Family</option>
+      </select>
+
+      <div class="modal-buttons">
+        <button id="saveBtn">Save</button>
+        <button id="closeBtn">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
